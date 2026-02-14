@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MySpot - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h1 class="logo">MySpot</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="artist.html">Artists</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="content">
+    <h2>Playlist Kamu</h2>
+
+    <div class="add-form">
+      <input id="title" type="text" placeholder="Judul Lagu">
+      <input id="image" type="url" placeholder="Link Gambar (URL)">
+      <input id="audio" type="url" placeholder="Link Audio MP3 (URL)">
+      <button onclick="addSong()">Tambah</button>
+    </div>
+
+    <div id="playlist" class="grid"></div>
+  </main>
+
+</div>
+
+<!-- PLAYER BAR -->
+<div class="player-bar">
+  <span id="nowPlaying">Belum ada lagu diputar</span>
+  <audio id="audioPlayer" controls></audio>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
